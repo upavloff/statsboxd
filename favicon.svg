@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32">
+<style>.ln{stroke:#6B675E}@media (prefers-color-scheme:dark){.ln{stroke:#9C978D}}</style>
+<g class="ln" stroke-width="2" stroke-linecap="round"><line x1="8.33" y1="18.83" x2="13.17" y2="23.67"/><line x1="17.79" y1="22.92" x2="24.71" y2="9.08"/></g>
+<g fill-opacity=".35" stroke-width="2"><circle cx="5.5" cy="16" r="4" fill="#FF8000" stroke="#FF8000"/><circle cx="16" cy="26.5" r="4" fill="#00E054" stroke="#00E054"/><circle cx="26.5" cy="5.5" r="4" fill="#40BCF4" stroke="#40BCF4"/></g>
+</svg>
